@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface": "#131314",
+                    "inverse-surface": "#e5e2e3",
+                    "on-tertiary-fixed": "#ffffff",
+                    "on-tertiary": "#1b1b1b",
+                    "surface-container": "#1f1f20",
+                    "surface-dim": "#131314",
+                    "on-background": "#e5e2e3",
+                    "inverse-primary": "#5d5f5f",
+                    "background": "#131314",
+                    "error": "#ffb4ab",
+                    "on-primary": "#1a1c1c",
+                    "surface-container-highest": "#353436",
+                    "on-error": "#690005",
+                    "on-surface-variant": "#c6c6c6",
+                    "primary-container": "#d4d4d4",
+                    "tertiary-fixed-dim": "#474747",
+                    "tertiary": "#e2e2e2",
+                    "primary": "#ffffff",
+                    "inverse-on-surface": "#303031",
+                    "surface-container-high": "#2a2a2b",
+                    "on-secondary-fixed": "#1b1b1b",
+                    "on-primary-fixed-variant": "#e2e2e2",
+                    "outline": "#919191",
+                    "on-secondary-fixed-variant": "#3b3b3b",
+                    "on-primary-container": "#000000",
+                    "surface-bright": "#39393a",
+                    "outline-variant": "#474747",
+                    "secondary": "#c6c6c6",
+                    "on-tertiary-fixed-variant": "#e2e2e2",
+                    "secondary-fixed-dim": "#ababab",
+                    "on-secondary-container": "#e2e2e2",
+                    "primary-fixed": "#5d5f5f",
+                    "on-secondary": "#1b1b1b",
+                    "surface-container-low": "#1b1b1c",
+                    "secondary-container": "#474747",
+                    "on-surface": "#e5e2e3",
+                    "surface-variant": "#353436",
+                    "surface-container-lowest": "#0e0e0f",
+                    "on-tertiary-container": "#000000",
+                    "on-primary-fixed": "#ffffff",
+                    "secondary-fixed": "#c6c6c6",
+                    "on-error-container": "#ffdad6",
+                    "tertiary-container": "#919191",
+                    "tertiary-fixed": "#5e5e5e",
+                    "surface-tint": "#c6c6c6",
+                    "error-container": "#93000a",
+                    "primary-fixed-dim": "#454747"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { background-color: #131314; color: #e5e2e3; font-family: 'Inter', sans-serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24; }
+        .glass-effect { background: rgba(19, 19, 20, 0.7); backdrop-filter: blur(24px); }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+    </style>
+</head>
+<body class="selection:bg-primary-container selection:text-on-primary-container">
+<!-- MOBILE VERSION -->
+<div class="md:hidden">
+    <!-- TopAppBar Shell -->
+    <header class="fixed top-0 left-0 w-full z-50 flex items-center justify-between px-6 h-20 bg-zinc-950/70 backdrop-blur-xl">
+    <a class="text-lg font-black tracking-[0.2em] text-white uppercase font-headline" href="index.html">VIVID SURFACE</a>
+    <a class="text-[10px] font-bold tracking-widest text-primary uppercase border border-primary/30 px-3 py-2 rounded-sm active:bg-primary active:text-on-primary transition-colors" href="contact.html">
+        Contact Now
+    </a>
+    </header>
+    <main class="pt-24 pb-20 px-4 min-h-screen">
+    <!-- Screen Title Section -->
+    <section class="mb-8 mt-4">
+    <div class="flex items-baseline gap-2 mb-1">
+    <span class="w-1.5 h-6 bg-primary"></span>
+    <h1 class="text-3xl font-bold font-headline tracking-tighter uppercase text-white">RESIDENTIAL MASTERPIECES</h1>
+    </div>
+    <p class="text-on-surface-variant text-sm tracking-wide font-body max-w-xs">High-performance architectural coatings for elite residential environments.</p>
+    </section>
+    <!-- Filter Component: The Inset Tech Style -->
+    <nav class="flex gap-2 overflow-x-auto hide-scrollbar mb-8 pb-2">
+    <button class="px-5 py-2.5 bg-white text-black font-label text-xs font-bold tracking-[0.1em] uppercase rounded-sm shrink-0">All</button>
+    <button class="px-5 py-2.5 bg-surface-container-highest text-on-surface font-label text-xs font-bold tracking-[0.1em] uppercase rounded-sm shrink-0 border border-white/5">Residential</button>
+    <button class="px-5 py-2.5 bg-surface-container-highest text-on-surface font-label text-xs font-bold tracking-[0.1em] uppercase rounded-sm shrink-0 border border-white/5">Commercial</button>
+    <button class="px-5 py-2.5 bg-surface-container-highest text-on-surface font-label text-xs font-bold tracking-[0.1em] uppercase rounded-sm shrink-0 border border-white/5">Industrial</button>
+    </nav>
+    <!-- Masonry-Inspired Grid -->
+    <div class="grid grid-cols-2 gap-3">
+    <!-- Large Feature Card -->
+    <div class="col-span-2 relative group overflow-hidden bg-surface-container-low rounded-lg aspect-[16/10]">
+    <img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 opacity-80 group-hover:opacity-100" data-alt="Modern luxury home exterior with high-gloss charcoal coating on architectural panels at twilight with dramatic uplighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC0JDvuCr8l6rgSKvapQo4K7fduG9rfZoorH6kJwdqlkPm84fj5vYXi3I0a-Mc0t8Xgt_P_vHfLpk21czDFV6bgvu6D-nW3tgXe4BJ1y3rAws7eXNOBgYFgdZimNy70T6Ce5a-WGL4LPYvShVtAbi6dj1nJKCRaI3PcfwHcvj6DmL55V5gJBRMfSl7-2jqIARc7iDCTMSiF2PM5Ti1PIosmR-N-3tCO8nQmwYnOe3DUudxCjQsIdIepCwym4zwfuiay9xnay2gvH2I"/>
+    <div class="absolute inset-0 bg-gradient-to-t from-zinc-950 via-transparent to-transparent"></div>
+    <div class="absolute bottom-0 left-0 p-5 w-full">
+    <span class="inline-block bg-surface-container-high text-[10px] font-bold tracking-widest uppercase px-2 py-0.5 mb-2 text-primary border-l-2 border-white">Residential Elite</span>
+    <h3 class="text-xl font-bold font-headline tracking-tight text-white uppercase">Project: Scottsdale Estate</h3>
+    <p class="text-xs text-on-surface-variant font-medium mt-1">High-Gloss Metallic Finish • 4,200 sq.ft</p>
+    </div>
+    </div>
+    <!-- Standard Grid Cards -->
+    <div class="relative group overflow-hidden bg-surface-container-low rounded-lg aspect-[4/5]">
+    <img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 opacity-80 group-hover:opacity-100" data-alt="Interior luxury living room featuring high-performance architectural floor coating with a mirror-like platinum sheen" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA8WpxifvmNUPaAPQSB1Zf6ByJGXe1ZNG34ZMsNhkkZnMWUg5moWu94ZdaGMiNVAXe7jdFQRyxaeXxuM87JzFJz2C3530aptsiKUu7JP9suSP1UrLQEXNBhuLVY681hp7xEB3J7NWPA2x2a-NYOwFQL-a2fmSQjMDjjjTnBqoCD7omhqbXePCMqgkQEStiwVGym0w5Q4rxeFtPEJm-uiArW-Q35MTy22BmdDbldcdhndkadxQP4nWhL0DoVaRxS9mM1-cYkj-cNH1I"/>
+    <div class="absolute inset-0 bg-gradient-to-t from-zinc-950/80 via-transparent to-transparent"></div>
+    <div class="absolute bottom-0 left-0 p-4 w-full">
+    <h3 class="text-sm font-bold font-headline tracking-tight text-white uppercase">Vail Glasshouse</h3>
+    <p class="text-[10px] text-on-surface-variant uppercase tracking-wider font-semibold">Crystal Clear Sealer</p>
+    </div>
+    </div>
+    <div class="relative group overflow-hidden bg-surface-container-low rounded-lg aspect-[4/5]">
+    <img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 opacity-80 group-hover:opacity-100" data-alt="Brutalistic concrete architecture with industrial-grade protective coating emphasizing the raw texture and deep charcoal tones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDVoF4DgvpS3N02rtm-i1lpX6Yyle48230RB6gEFSxKv4k3JDJwbGoljt05qqzwLccAU3_NDWlKLif7krqWgzPaxwGwJzjj29LVWvWANki1sEOuqgiMGh0Mx8P3vmPT6ypF45v5jOoTZ4up3eTMwq3xbj1GpWTjbEfdHqfvRlrvTuuRoriQOMFenimEhkXidIkPP6l0UKBWTj8ozCNV4sEG0fBsKzBVvRZf2l3VEnrQ3ILC7qj3lBvAT3eyVvlJKsIGTni_QM11Iw8"/>
+    <div class="absolute inset-0 bg-gradient-to-t from-zinc-950/80 via-transparent to-transparent"></div>
+    <div class="absolute bottom-0 left-0 p-4 w-full">
+    <h3 class="text-sm font-bold font-headline tracking-tight text-white uppercase">Malibu Monolith</h3>
+    <p class="text-[10px] text-on-surface-variant uppercase tracking-wider font-semibold">Matte Stealth Gray</p>
+    </div>
+    </div>
+    <div class="col-span-2 relative group overflow-hidden bg-surface-container-low rounded-lg aspect-[16/9]">
+    <img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 opacity-80 group-hover:opacity-100" data-alt="Luxury pool deck with seamless high-grip architectural coating in a neutral platinum tone under bright summer sun" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAYAghcIQswaCT0NCCyC3T5EVcU4Gk7e7GcV-40H1u1aFd3bTbGLC228fOiQ08UEAGDm-5OMjLPP1LfK7FqjZh4Ofj2nR4-ssCOhsLcWguWg9oWIz-6729jdvFPfPh7jrWuT1smGMC4GMoNNb68JHksel6KvpzOzqpvdbLmhkCLITrHlj_-k9o6-WBvAQ2s8aX06nxZxfeB3ACatBdgwesoPv-pQmiBvI4Txdxanxm0O0k2hgXiid10AXZfajH4QTqtdXk1hyf-4QI"/>
+    <div class="absolute inset-0 bg-gradient-to-t from-zinc-950 via-transparent to-transparent"></div>
+    <div class="absolute bottom-0 left-0 p-5 w-full flex justify-between items-end">
+    <div>
+    <span class="inline-block bg-surface-container-high text-[10px] font-bold tracking-widest uppercase px-2 py-0.5 mb-2 text-primary border-l-2 border-white">Residential Elite</span>
+    <h3 class="text-lg font-bold font-headline tracking-tight text-white uppercase">Project: Beverly Terrace</h3>
+    </div>
+    <span class="material-symbols-outlined text-white/50 text-xl">arrow_outward</span>
+    </div>
+    </div>
+    </div>
+    <!-- Spec-Sheet Chips Section -->
+    <section class="mt-12 mb-6">
+    <h4 class="text-[10px] font-black tracking-[0.2em] text-zinc-500 uppercase mb-4">Technical Standards</h4>
+    <div class="flex flex-wrap gap-2">
+    <span class="bg-surface-container-high text-on-tertiary-fixed-variant px-3 py-1.5 text-[10px] font-bold font-label uppercase tracking-widest rounded-sm">UVR Resistant</span>
+    <span class="bg-surface-container-high text-on-tertiary-fixed-variant px-3 py-1.5 text-[10px] font-bold font-label uppercase tracking-widest rounded-sm">Chemical Inert</span>
+    <span class="bg-surface-container-high text-on-tertiary-fixed-variant px-3 py-1.5 text-[10px] font-bold font-label uppercase tracking-widest rounded-sm">High-Gloss Mirror</span>
+    </div>
+    </section>
+    </main>
+    <!-- BottomNavBar Shell -->
+    <nav class="fixed bottom-0 w-full z-50 pb-safe bg-zinc-950/80 backdrop-blur-2xl border-t border-white/5">
+    <div class="flex justify-around items-center h-16 w-full px-4">
+    <a class="flex flex-col items-center justify-center text-zinc-500 opacity-60 hover:opacity-100 transition-all cursor-pointer" href="index.html">
+    <span class="material-symbols-outlined">home_work</span>
+    <span class="font-['Inter'] text-[10px] font-medium tracking-widest uppercase mt-1">Home</span>
+    </a>
+    <a class="flex flex-col items-center justify-center text-zinc-500 opacity-60 hover:opacity-100 transition-all cursor-pointer" href="services.html">
+    <span class="material-symbols-outlined">layers</span>
+    <span class="font-['Inter'] text-[10px] font-medium tracking-widest uppercase mt-1">Services</span>
+    </a>
+    <!-- Active State: Gallery -->
+    <a class="flex flex-col items-center justify-center text-white scale-110 transition-all cursor-pointer" href="gallery.html">
+    <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">collections</span>
+    <span class="font-['Inter'] text-[10px] font-medium tracking-widest uppercase mt-1">Gallery</span>
+    </a>
+    <a class="flex flex-col items-center justify-center text-zinc-500 opacity-60 hover:opacity-100 transition-all cursor-pointer" href="quote.html">
+    <span class="material-symbols-outlined">calculate</span>
+    <span class="font-['Inter'] text-[10px] font-medium tracking-widest uppercase mt-1">Quote</span>
+    </a>
+    </div>
+    </nav>
+</div>
+
+<!-- DESKTOP VERSION -->
+<div class="hidden md:block">
+<!-- Mouse Follower -->
+<div class="fixed top-0 left-0 w-8 h-8 rounded-full border border-primary/30 pointer-events-none z-[100] transition-transform duration-300 ease-out -translate-x-1/2 -translate-y-1/2 hidden lg:block" id="mouse-follower"></div>
+<div class="fixed top-0 left-0 w-1 h-1 bg-primary rounded-full pointer-events-none z-[101] -translate-x-1/2 -translate-y-1/2 hidden lg:block" id="mouse-dot"></div>
+<!-- Scroll Progress Indicator -->
+<div class="fixed top-0 left-0 w-full h-1 z-[60] pointer-events-none">
+    <div class="h-full bg-primary w-0 transition-all duration-150 ease-out shadow-[0_0_10px_rgba(255,255,255,0.5)]" id="scroll-progress"></div>
+</div>
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-[#131314]/70 backdrop-blur-xl transition-colors duration-500">
+<div class="flex justify-between items-center px-6 md:px-12 h-20 w-full">
+<a class="text-2xl font-black tracking-tighter text-[#FFFFFF] font-headline" href="index.html">VIVID SURFACE</a>
+<div class="hidden md:flex items-center gap-10 font-headline font-bold tracking-tight uppercase text-[13px]">
+<a class="text-[#D4D4D4] hover:text-[#FFFFFF] transition-colors" href="services.html">Services</a>
+<a class="text-[#FFFFFF] border-b border-[#FFFFFF]/50 pb-1" href="gallery.html">Gallery</a>
+<a class="text-[#D4D4D4] hover:text-[#FFFFFF] transition-colors" href="contact.html">Contact</a>
+</div>
+<div class="flex items-center gap-4">
+<a class="hidden sm:block bg-primary text-on-primary px-8 py-3 font-headline font-bold text-[12px] tracking-widest rounded-DEFAULT hover:bg-gradient-to-br hover:from-primary hover:to-primary-container transition-all duration-300 shadow-xl shadow-black/20 text-center" href="quote.html">
+                GET A QUOTE
+            </a>
+<button class="md:hidden text-primary p-2" id="mobile-menu-btn">
+<span class="material-symbols-outlined" style="font-size: 30px;">menu</span>
+</button>
+</div>
+</div>
+<!-- Mobile Menu -->
+<div class="hidden md:hidden bg-[#131314] border-t border-outline-variant/15 px-6 py-8 space-y-6" id="mobile-menu">
+<a class="block text-xl font-headline font-bold tracking-tight uppercase text-[#D4D4D4]" href="services.html">Services</a>
+<a class="block text-xl font-headline font-bold tracking-tight uppercase text-[#D4D4D4]" href="gallery.html">Gallery</a>
+<a class="block text-xl font-headline font-bold tracking-tight uppercase text-[#D4D4D4]" href="contact.html">Contact</a>
+<a class="block w-full bg-primary text-on-primary px-8 py-4 font-headline font-bold text-[14px] tracking-widest rounded-DEFAULT text-center" href="quote.html">
+            GET A QUOTE
+        </a>
+</div>
+</nav>
+<!-- SideNavBar (Instant Quote) -->
+<a class="fixed right-0 top-1/2 -translate-y-1/2 z-40 flex flex-col items-center py-6 px-3 bg-[#FFFFFF] rounded-l-sm shadow-[0_0_40px_rgba(255,255,255,0.06)] hover:-translate-x-1 transition-transform duration-300 group" href="quote.html">
+<div class="flex flex-col items-center gap-2">
+<span class="material-symbols-outlined text-[#131314]" style="font-variation-settings: 'FILL' 1;">bolt</span>
+<span class="font-['Inter'] font-semibold text-[10px] uppercase tracking-widest text-[#131314] [writing-mode:vertical-lr] rotate-180">Instant Quote</span>
+</div>
+</a>
+<main class="pt-32 pb-20">
+<!-- Hero Section -->
+<section class="px-12 mb-24">
+<div class="flex flex-col md:flex-row justify-between items-end gap-8">
+<div class="max-w-4xl">
+<span class="text-xs font-label uppercase tracking-[0.3em] text-outline mb-4 block">Archive 2024 / RESIDENTIAL MASTERPIECES</span>
+<h1 class="text-6xl md:text-8xl font-headline font-extrabold tracking-tighter leading-none text-primary">
+                        RESIDENTIAL<br/>ELEVATION
+                    </h1>
+</div>
+<div class="flex flex-col items-end text-right">
+<p class="text-on-surface-variant font-body max-w-xs leading-relaxed mb-6">
+                        Bespoke high-end finishes for luxury garages, sophisticated basements, and premium poolside retreats.
+                    </p>
+<div class="flex gap-4">
+<div class="bg-surface-container-high px-4 py-2 flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+<span class="text-[10px] font-label uppercase tracking-widest text-primary">Live Now: Luxury Home Collection</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Category Filter -->
+<section class="px-12 mb-16 overflow-x-auto no-scrollbar">
+<div class="flex gap-12 border-b border-outline-variant/15 pb-6">
+<button class="group flex items-center gap-3 transition-all">
+<span class="text-2xl font-headline font-bold text-primary">00</span>
+<span class="text-sm font-label uppercase tracking-widest text-primary border-b border-primary">All Projects</span>
+</button>
+<button class="group flex items-center gap-3 transition-all">
+<span class="text-2xl font-headline font-bold text-primary">01</span>
+<span class="text-sm font-label uppercase tracking-widest text-primary">Residential</span>
+</button>
+<button class="group flex items-center gap-3 transition-all opacity-40 hover:opacity-100">
+<span class="text-2xl font-headline font-bold">02</span>
+<span class="text-sm font-label uppercase tracking-widest">Commercial</span>
+</button>
+<button class="group flex items-center gap-3 transition-all opacity-40 hover:opacity-100">
+<span class="text-2xl font-headline font-bold">03</span>
+<span class="text-sm font-label uppercase tracking-widest">Industrial</span>
+</button>
+</div>
+</section>
+<!-- Gallery Grid (Bento Style) -->
+<section class="px-12 grid grid-cols-1 md:grid-cols-12 gap-6">
+<!-- Large Feature Item: Luxury Garage -->
+<div class="md:col-span-8 group relative aspect-[16/9] overflow-hidden bg-surface-container">
+<img alt="Luxury Home Garage" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 opacity-80" data-alt="ultra-modern luxury residential garage with a mirror-finish silver and charcoal metallic epoxy floor reflecting high-end supercars and architectural lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-y40aYNpppD94VSQxo7-DUqZtvE1_q0XIQoVVDF52ISGPfMGz12WdEbt_L8JyABITMsxC79sm0vABfXswjeW2zM8m1PENEly1r1Wc0K6YsvWGX84d1XxXQVBftmjlI2I8cg5SdZhViyxgcOHwCuiMbabNlJL_YY9BoSzN8YhZNNTU8Fq4OEwo40mGenmE5SSL9oQ_DDC5sZG0Iz0OpdhxpulDXR1kMdYfUKgZe3lUzxRsnGPHtrapImHRBnX3YHuYUQfBrYxEV50"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface/80 to-transparent flex flex-col justify-end p-10">
+<span class="text-[10px] font-label uppercase tracking-[0.4em] text-primary-container mb-2">Project: Scottsdale Estate Garage</span>
+<h3 class="text-3xl font-headline font-bold text-primary">TITAN METALLIC SERIES</h3>
+<div class="mt-4 flex gap-2">
+<span class="bg-surface-container-high px-3 py-1 text-[9px] font-label uppercase tracking-widest text-on-surface-variant">Residential Elite</span>
+<span class="bg-surface-container-high px-3 py-1 text-[9px] font-label uppercase tracking-widest text-on-surface-variant">UV Stable</span>
+</div>
+</div>
+</div>
+<!-- Small Detail Item: Pool Deck -->
+<div class="md:col-span-4 group relative aspect-square overflow-hidden bg-surface-container">
+<img alt="Pool Deck Coating" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 opacity-80" data-alt="luxury outdoor pool deck area with a seamless cool-touch architectural coating in a soft sand-tone finish with non-slip texture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCiMZRaqydiwkjV0HQBT1KCmZsSWa8_PsYR8hDOnUDsUwRfRKC0_1mADEMEA3KW-yqr6xpdZiwp7i1PDze3O7hss-HPjgt9E9lU-_OkOnVHYm-xwEchj2M66RQIaMsAzjCn1yKCZp4Na1qCI9fNvnEdljffFg8G0tno1k_H8Wgp9pohLBSM1imIZyjuAafJZTC_DVaqc1SJtuGjSzp2-_GRJCJGjhzPSznofdI0tL08nZv-ONSPHH-MHiWSNVCo-9bGCQmdJCimvEA"/>
+<div class="absolute inset-0 flex flex-col justify-end p-8 bg-surface/40 group-hover:bg-surface/10 transition-colors">
+<span class="text-[10px] font-label uppercase tracking-[0.4em] text-primary-container">Outdoor Living</span>
+<h3 class="text-xl font-headline font-bold text-primary">AQUAGUARD ARCHITECTURAL</h3>
+</div>
+</div>
+<!-- Vertical Item: Basement Lounge -->
+<div class="md:col-span-4 group relative aspect-[3/4] overflow-hidden bg-surface-container">
+<img alt="High-End Basement" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 opacity-80" data-alt="sophisticated residential basement bar and lounge with a deep onyx marble-effect epoxy floor and contemporary recessed lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDectlhSzWfQR73QLDX_ywe4DgovQbGrWUwwX8Ki0WiiO94l-jiV70nDU2tVKFaOL7HvU5EeEhqGcmuo20BEQAUT6G-iAOTnzTb5S2qvs3LyAkBFUfFHsccswOX8fe1l6_I-BAYLfgqVV8IGo-mhVN0mdEluond8uDkLCHFwYy7DdOioFZp00tbC21sQxANbSQ5gg8Qr_tZBQ7RQwl1mnGZexrIi2dEpytmxuOsYLZv7UvEDxmuYXCA3xpL6yf4TgdCCpSspvdarYE"/>
+<div class="absolute inset-0 p-8 flex flex-col justify-between">
+<div class="flex justify-end">
+<span class="material-symbols-outlined text-primary text-3xl">north_east</span>
+</div>
+<div>
+<span class="text-[10px] font-label uppercase tracking-[0.4em] text-primary-container">Residential Entertainment</span>
+<h3 class="text-xl font-headline font-bold text-primary">MARBLE-INFUSED LOUNGE</h3>
+</div>
+</div>
+</div>
+<!-- Horizontal Item: Industrial -->
+<div class="md:col-span-8 group relative aspect-[16/7] overflow-hidden bg-surface-container">
+<img alt="Industrial Warehouse" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 opacity-80" data-alt="expansive industrial warehouse floor with a flawless high-gloss gray epoxy coating reflecting bright overhead clinical lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAqknFfCx1bRQ7Gompfg8WjP2kyDR-1auDKwgTcjGfofPDJHRmr2VUTTnDDpqfBI2g94RC3nhUkjGAdouM_AgXVaS9zHZysAu0rqYGtvyZv8UDQZOl0JbR4bZPMFTWWIeQntbU6BRNriKNSBlSIOAzs5Ju0Okb__kGKckwyMYzsNkGngOBNMIfmCZ9ebuROqj5m3vE62khwAY11KA8wE7HQII_kYmcB7F0OTAfV3iAXJswEc9wV7efrimEPSgfC2yqrobQKYseauk"/>
+<div class="absolute inset-0 bg-gradient-to-r from-surface/90 to-transparent flex flex-col justify-center p-12">
+<span class="text-[10px] font-label uppercase tracking-[0.4em] text-primary-container mb-2">Industrial Excellence</span>
+<h3 class="text-4xl font-headline font-bold text-primary max-w-md leading-tight">PLATINUM INDUSTRIAL SHIELD</h3>
+</div>
+</div>
+<!-- Grid Item: Commercial -->
+<div class="md:col-span-4 group relative aspect-square overflow-hidden bg-surface-container">
+<img alt="Corporate Lobby" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 opacity-80" data-alt="minimalist corporate office lobby with a seamless bone-white high-gloss floor, reflecting abstract wall art and metal accents" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD0zEm2sTt8fFJ7JyI9yBLLbGJMginD763CXsx2ikKbhUbnuVyM_jtorodXEhXQ_2usp_Ur7YH_LY4mYCdoNrKiKVMz_8WMZgHYvAs7dn3lnatQGj73bmVB_JZDZpVFJBHtUO0TqGYokpRtt2xkVReP9PJw0elGUkg9qLTQqCiP8ftewSsg0CaUqiTrzl2mSC4hBJx0uEbtK-l-k6TLCO90Q9Yx4IeE-4WnAEuA7XEkKaGgiWURASiKi306pvteiIw7opCKHawmUw0"/>
+<div class="absolute top-4 left-4">
+<span class="bg-primary text-on-primary px-3 py-1 text-[10px] font-bold tracking-widest uppercase">COMMERCIAL</span>
+</div>
+<div class="absolute bottom-6 left-6">
+<h3 class="text-xl font-headline font-bold text-primary">ARCHITECTURAL SEAMLESS</h3>
+</div>
+</div>
+<!-- Grid Item: Technical Detail -->
+<div class="md:col-span-4 group relative aspect-square overflow-hidden bg-surface-container">
+<img alt="Laboratory Floor" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 opacity-80" data-alt="sterile high-tech laboratory environment with a bright white anti-microbial epoxy floor surface, reflecting scientific equipment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDn1goyVCA2RUtNTbHCWbTfyYIUUte_otZbDwoIp2MuSSlBAVDVMwlAXihfkP7nRt7soj8X3Cx2jgNRTeQYvE9BmLF01IMc_cT8FFH8koNlZ9Aa25RsDxe2rlIZFR17De9BYQ3nbVO3S5NN2alHVv30h6GOs20hZhuFVCE7XqKgI8sYIxJhcEzqjH041diG07AvvEa9YIywgI_P_kpMiNZEGsQtZ2XLxb9GKmdo1B_jt0sRgw-J8ZC_CqBjW1xbP-F9T93YNX1yIdk"/>
+<div class="absolute inset-0 bg-surface/20 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="bg-primary text-on-primary px-8 py-3 font-bold text-xs tracking-widest uppercase">VIEW INDUSTRIAL</button>
+</div>
+</div>
+<!-- Grid Item: Retail -->
+<div class="md:col-span-4 group relative aspect-square overflow-hidden bg-surface-container">
+<img alt="Gym Floor Coating" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 opacity-80" data-alt="modern commercial gym with heavy-duty black and gray speckled floor finish, dramatic lighting highlighting equipment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDiK-KMTP1GHbEJwDuCzcxwuMMT3DpFxan-GR-NivGGouRPDAL9lBva6gV2NwNkCY06et35RsaIHzmzsAMO9NdRirYGiySfgMJscLChQjv5BtBy8fd8ixm6LSzE7c6P1eoUPWbNwGHR-wqdBiE4xfrCztBiNT4fO9sqEuRC2Y54x6r2AjdjL1QjsKERMMcSuqOLt19WQx0IUezoziUTxD6FB9-Qnsa3HcyFE-86tt8gH7FoOoR4nnroT2nvLusSErFag9vEMGfLRWs"/>
+<div class="absolute bottom-6 right-6 text-right">
+<h3 class="text-xl font-headline font-bold text-primary">COMMERCIAL ELITE</h3>
+<p class="text-[10px] font-label uppercase tracking-widest text-outline">Industrial Commercial</p>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="px-12 mt-32">
+<div class="bg-surface-container-low p-20 flex flex-col items-center text-center relative overflow-hidden">
+<div class="absolute top-0 right-0 w-96 h-96 bg-primary/5 blur-[120px] -translate-y-1/2 translate-x-1/2"></div>
+<h2 class="text-4xl md:text-5xl font-headline font-extrabold tracking-tighter text-primary mb-8 max-w-2xl">
+                    READY TO TRANSFORM YOUR HOME?
+                </h2>
+<div class="flex flex-col md:flex-row gap-6">
+<a class="bg-primary text-on-primary px-12 py-4 text-sm font-bold tracking-[0.2em] uppercase hover:bg-primary-container transition-all" href="quote.html">
+                        REQUEST RESIDENTIAL SPEC
+                    </a>
+<a class="border border-primary/20 text-primary px-12 py-4 text-sm font-bold tracking-[0.2em] uppercase hover:bg-primary/5 transition-all" href="contact.html">
+                        BOOK HOME CONSULTATION
+                    </a>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#0E0E0F] border-t border-[#474747]/15">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12 px-6 md:px-12 py-20 w-full">
+<div class="space-y-6">
+<div class="text-xl font-bold text-[#FFFFFF] uppercase font-headline">VIVID SURFACE</div>
+<p class="text-[#D4D4D4] font-body text-[13px] max-w-xs opacity-80 leading-relaxed">
+                    Engineering premium residential coatings for elite environments. From luxury home garages to high-end interiors, we define the surface.
+                </p>
+</div>
+<div class="grid grid-cols-2 gap-8">
+<div>
+<h5 class="text-primary text-[11px] font-bold tracking-[0.2em] uppercase mb-6">Navigation</h5>
+<ul class="space-y-4">
+<li><a class="text-[#474747] hover:text-[#D4D4D4] transition-colors font-body text-[13px]" href="services.html">Services</a></li>
+<li><a class="text-[#474747] hover:text-[#D4D4D4] transition-colors font-body text-[13px]" href="gallery.html">Gallery</a></li>
+<li><a class="text-[#474747] hover:text-[#D4D4D4] transition-colors font-body text-[13px]" href="contact.html">Contact</a></li>
+</ul>
+</div>
+<div>
+<h5 class="text-primary text-[11px] font-bold tracking-[0.2em] uppercase mb-6">Network</h5>
+<ul class="space-y-4">
+<li><a class="text-[#474747] hover:text-[#D4D4D4] transition-colors font-body text-[13px]" href="#">Instagram</a></li>
+<li><a class="text-[#474747] hover:text-[#D4D4D4] transition-colors font-body text-[13px]" href="#">LinkedIn</a></li>
+<li><a class="text-[#474747] hover:text-[#D4D4D4] transition-colors font-body text-[13px]" href="contact.html">HQ: South Bend, IN</a></li>
+</ul>
+</div>
+</div>
+<div class="flex flex-col md:items-end justify-between">
+<div class="text-right hidden md:block">
+<span class="font-label text-[10px] tracking-[0.3em] text-[#474747] uppercase block mb-2">Private Client Registry</span>
+<div class="flex gap-2">
+<input class="bg-surface-container-highest border-none text-primary text-xs px-4 py-2 w-48 focus:ring-1 focus:ring-primary/50" placeholder="Email" type="email"/>
+<button class="bg-primary text-on-primary p-2 flex items-center justify-center">
+<span class="material-symbols-outlined" style="font-size: 16px;">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="text-[#D4D4D4] font-body text-[11px] opacity-60 mt-12 md:mt-0">
+                    © 2024 VIVID SURFACE LLC. LUXURY RESIDENTIAL COATINGS.
+                </div>
+</div>
+</div>
+</footer>
+</div>
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+        const hamburger = document.getElementById('mobile-hamburger-gallery');
+        
+        const toggleMenu = () => {
+             if (menu) menu.classList.toggle('hidden');
+        };
+
+        if (btn) btn.addEventListener('click', toggleMenu);
+        if (hamburger) hamburger.addEventListener('click', toggleMenu);
+
+        // Scroll Progress Logic
+        const progressBar = document.getElementById('scroll-progress');
+        if (progressBar) {
+            window.addEventListener('scroll', () => {
+                const winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+                const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+                const scrolled = (winScroll / height) * 100;
+                progressBar.style.width = scrolled + "%";
+            });
+        }
+
+        // Mouse Follower Logic
+        const follower = document.getElementById('mouse-follower');
+        const dot = document.getElementById('mouse-dot');
+        if (follower && dot) {
+            window.addEventListener('mousemove', (e) => {
+                follower.style.left = e.clientX + 'px';
+                follower.style.top = e.clientY + 'px';
+                dot.style.left = e.clientX + 'px';
+                dot.style.top = e.clientY + 'px';
+            });
+        }
+    });
+</script>
+</body></html>

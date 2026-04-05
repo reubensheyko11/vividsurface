@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Get an Instant Quote | VIVID SURFACE</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@700;800&amp;family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface": "#131314",
+                    "inverse-surface": "#e5e2e3",
+                    "on-tertiary-fixed": "#ffffff",
+                    "on-tertiary": "#1b1b1b",
+                    "surface-container": "#1f1f20",
+                    "surface-dim": "#131314",
+                    "on-background": "#e5e2e3",
+                    "inverse-primary": "#5d5f5f",
+                    "background": "#131314",
+                    "error": "#ffb4ab",
+                    "on-primary": "#1a1c1c",
+                    "surface-container-highest": "#353436",
+                    "on-error": "#690005",
+                    "on-surface-variant": "#c6c6c6",
+                    "primary-container": "#d4d4d4",
+                    "tertiary-fixed-dim": "#474747",
+                    "tertiary": "#e2e2e2",
+                    "primary": "#ffffff",
+                    "inverse-on-surface": "#303031",
+                    "surface-container-high": "#2a2a2b",
+                    "on-secondary-fixed": "#1b1b1b",
+                    "on-primary-fixed-variant": "#e2e2e2",
+                    "outline": "#919191",
+                    "on-secondary-fixed-variant": "#3b3b3b",
+                    "on-primary-container": "#000000",
+                    "surface-bright": "#39393a",
+                    "outline-variant": "#474747",
+                    "secondary": "#c6c6c6",
+                    "on-tertiary-fixed-variant": "#e2e2e2",
+                    "secondary-fixed-dim": "#ababab",
+                    "on-secondary-container": "#e2e2e2",
+                    "primary-fixed": "#5d5f5f",
+                    "on-secondary": "#1b1b1b",
+                    "surface-container-low": "#1b1b1c",
+                    "secondary-container": "#474747",
+                    "on-surface": "#e5e2e3",
+                    "surface-variant": "#353436",
+                    "surface-container-lowest": "#0e0e0f",
+                    "on-tertiary-container": "#000000",
+                    "on-primary-fixed": "#ffffff",
+                    "secondary-fixed": "#c6c6c6",
+                    "on-error-container": "#ffdad6",
+                    "tertiary-container": "#919191",
+                    "tertiary-fixed": "#5e5e5e",
+                    "surface-tint": "#c6c6c6",
+                    "error-container": "#93000a",
+                    "primary-fixed-dim": "#454747"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .platinum-gradient {
+            background: linear-gradient(135deg, #FFFFFF 0%, #D4D4D4 100%);
+        }
+        .glass-panel {
+            background: rgba(19, 19, 20, 0.7);
+            backdrop-filter: blur(24px);
+        }
+        /* Style for custom checkboxes */
+        .custom-checkbox {
+            appearance: none;
+            width: 1.25rem;
+            height: 1.25rem;
+            border: 1px solid #474747;
+            border-radius: 0.125rem;
+            background-color: #353436;
+            cursor: pointer;
+            position: relative;
+            transition: all 0.2s;
+        }
+        .custom-checkbox:checked {
+            background-color: #ffffff;
+            border-color: #ffffff;
+        }
+        .custom-checkbox:checked::after {
+            content: 'check';
+            font-family: 'Material Symbols Outlined';
+            font-size: 16px;
+            color: #131314;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary selection:text-on-primary">
+<!-- MOBILE VERSION -->
+<div class="md:hidden">
+    <!-- TopAppBar -->
+    <header class="fixed top-0 left-0 w-full z-50 flex items-center justify-between px-6 h-20 bg-zinc-950/70 backdrop-blur-xl">
+    <a class="text-lg font-black tracking-[0.2em] text-white font-headline uppercase" href="index.html">VIVID SURFACE</a>
+    <a class="text-[10px] font-bold tracking-widest text-primary uppercase border border-primary/30 px-3 py-2 rounded-sm active:bg-primary active:text-on-primary transition-colors" href="contact.html">
+        Contact Now
+    </a>
+    </header>
+    <main class="pt-24 pb-32 px-6">
+    <!-- Title & Intro -->
+    <div class="mb-10">
+    <span class="text-[10px] font-bold tracking-[0.3em] uppercase text-outline mb-2 block">Estimator Tool</span>
+    <h2 class="text-4xl font-headline font-extrabold tracking-tighter text-primary leading-none uppercase">GET AN INSTANT QUOTE</h2>
+    <div class="w-12 h-1 bg-primary mt-4"></div>
+    </div>
+    <!-- Quote Form -->
+    <div class="space-y-8">
+    <!-- Service Category: Horizontal Selector -->
+    <section>
+    <label class="block text-[10px] font-bold uppercase tracking-widest text-outline mb-4">Service Category</label>
+    <div class="flex gap-2 overflow-x-auto no-scrollbar pb-2">
+    <button class="flex-shrink-0 px-6 py-3 bg-surface-container-high text-white font-headline font-bold text-xs uppercase tracking-wider rounded-sm border border-white/5">Garage</button>
+    <button class="flex-shrink-0 px-6 py-3 bg-surface-container-low text-zinc-500 font-headline font-bold text-xs uppercase tracking-wider rounded-sm hover:bg-surface-container transition-colors">Basement</button>
+    <button class="flex-shrink-0 px-6 py-3 bg-surface-container-low text-zinc-500 font-headline font-bold text-xs uppercase tracking-wider rounded-sm hover:bg-surface-container transition-colors">Industrial</button>
+    <button class="flex-shrink-0 px-6 py-3 bg-surface-container-low text-zinc-500 font-headline font-bold text-xs uppercase tracking-wider rounded-sm hover:bg-surface-container transition-colors">Commercial</button>
+    </div>
+    </section>
+    <!-- Coating System: Visual Cards -->
+    <section>
+    <label class="block text-[10px] font-bold uppercase tracking-widest text-outline mb-4">Coating System</label>
+    <div class="grid grid-cols-2 gap-3">
+    <div class="relative aspect-video rounded-sm overflow-hidden group cursor-pointer border border-primary/20">
+    <img class="absolute inset-0 w-full h-full object-cover grayscale brightness-50 group-hover:brightness-75 transition-all" data-alt="Close-up of a high-gloss grey industrial floor coating with subtle metallic flakes and sharp reflections" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDP1lbGuFfVih_Dzq7Bhbk4Qwv4NfKBgYWP2dEIXEDFsy5m46o6agkaVx6vbvcmd_gCa5IA-GX5-lP-o20JDPovmxaCqb2qsbN4sSY8icBt6MrVW9ZK31FtMWXZW-FnnLOhnyGdHNvZcOHIrZZIBECtL0VdmNlYSUB_vW31jMJtBgWMmzhjB1CswSg8BSN9Gy0JDKpLYUKHRD0jbJTuiFbQmc4QwakQAcNf-ZUROsGMeL7CICpYAWPrM9AAqjkPKJYS6gVukt0yJ2o"/>
+    <div class="absolute inset-0 p-3 flex flex-col justify-end">
+    <span class="text-white font-headline font-bold text-sm tracking-tight uppercase">Solid Platinum</span>
+    </div>
+    </div>
+    <div class="relative aspect-video rounded-sm overflow-hidden group cursor-pointer border border-white/5">
+    <img class="absolute inset-0 w-full h-full object-cover grayscale brightness-50 group-hover:brightness-75 transition-all" data-alt="Textured surface of a multi-color granite flake floor coating with a clear protective top layer" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCyI01y6QJ7o3IMCgAAuHw_eAVyHfYwAtIUuJsXX7BvD5XCJc_P7OKsdd2QMEUmx04t87cUlB8fKW87Niv9Lqn8h9hWMtRf6Ev9Lcm1YYpHT2Fvv2OElKYIbkZyRBOJy526QBT01ZHtRDGdmYcSWA513kJA1Fe4phFNRze2ZqnCV2umQ--TYR4snOpLZQ0G2Nk4NEyOu4K8zgjm0SW2--bxglWMNmb6fACg_ellc1xEpMclq8lRPTkvhraSueZZmckMqt9QsfZ0RHM"/>
+    <div class="absolute inset-0 p-3 flex flex-col justify-end">
+    <span class="text-white/60 font-headline font-bold text-sm tracking-tight uppercase">Multi Flake</span>
+    </div>
+    </div>
+    </div>
+    </section>
+    <!-- Surface Condition & Sq Footage -->
+    <div class="grid grid-cols-1 gap-6">
+    <section>
+    <label class="block text-[10px] font-bold uppercase tracking-widest text-outline mb-2">Surface Condition</label>
+    <select class="w-full bg-surface-container-highest text-white border-none rounded-sm px-4 py-4 font-body text-sm focus:ring-1 focus:ring-primary/50 appearance-none">
+    <option>Good (No cracks, minimal prep)</option>
+    <option>Fair (Some etching required)</option>
+    <option>Poor (Major repairs needed)</option>
+    </select>
+    </section>
+    <section>
+    <label class="block text-[10px] font-bold uppercase tracking-widest text-outline mb-2">Total Sq Footage</label>
+    <div class="relative">
+    <input class="w-full bg-surface-container-highest text-white border-none rounded-sm px-4 py-4 font-headline font-bold text-xl placeholder:text-zinc-700 focus:ring-1 focus:ring-primary/50" placeholder="e.g. 400" type="number"/>
+    <span class="absolute right-4 top-1/2 -translate-y-1/2 text-zinc-600 font-bold text-xs uppercase">sq ft</span>
+    </div>
+    </section>
+    </div>
+    <!-- Climate Add-ons: Spec-Sheet Chips -->
+    <section>
+    <label class="block text-[10px] font-bold uppercase tracking-widest text-outline mb-4">Climate Add-ons</label>
+    <div class="space-y-3">
+    <label class="flex items-center justify-between p-4 bg-surface-container-low rounded-sm cursor-pointer group hover:bg-surface-container transition-colors">
+    <div class="flex flex-col">
+    <span class="text-sm font-headline font-bold text-white uppercase">Moisture Barrier</span>
+    <span class="text-[10px] text-zinc-500 uppercase tracking-tighter">Essential for basements</span>
+    </div>
+    <div class="w-5 h-5 rounded-sm border-2 border-primary/20 flex items-center justify-center group-has-[:checked]:bg-primary group-has-[:checked]:border-primary transition-all">
+    <input class="hidden" type="checkbox"/>
+    <span class="material-symbols-outlined text-[14px] text-zinc-950 font-bold">check</span>
+    </div>
+    </label>
+    <label class="flex items-center justify-between p-4 bg-surface-container-low rounded-sm cursor-pointer group hover:bg-surface-container transition-colors">
+    <div class="flex flex-col">
+    <span class="text-sm font-headline font-bold text-white uppercase">Anti-slip Texture</span>
+    <span class="text-[10px] text-zinc-500 uppercase tracking-tighter">High-grip finish</span>
+    </div>
+    <div class="w-5 h-5 rounded-sm border-2 border-primary/20 flex items-center justify-center">
+    <input checked="" class="hidden" type="checkbox"/>
+    <span class="material-symbols-outlined text-[14px] text-zinc-950 font-bold" style="font-variation-settings: 'FILL' 1;">check</span>
+    </div>
+    </label>
+    <label class="flex items-center justify-between p-4 bg-surface-container-low rounded-sm cursor-pointer group hover:bg-surface-container transition-colors">
+    <div class="flex flex-col">
+    <span class="text-sm font-headline font-bold text-white uppercase">UV-resistant</span>
+    <span class="text-[10px] text-zinc-500 uppercase tracking-tighter">Prevention of yellowing</span>
+    </div>
+    <div class="w-5 h-5 rounded-sm border-2 border-primary/20 flex items-center justify-center">
+    <input class="hidden" type="checkbox"/>
+    <span class="material-symbols-outlined text-[14px] text-zinc-950 font-bold">check</span>
+    </div>
+    </label>
+    </div>
+    </section>
+    <!-- Action Button -->
+    <button class="w-full py-5 bg-gradient-to-br from-white to-[#D4D4D4] text-black font-headline font-extrabold text-sm uppercase tracking-[0.2em] rounded-sm active:scale-[0.98] transition-all shadow-xl shadow-white/5">
+                    CALCULATE ESTIMATE
+                </button>
+    <!-- Info Box -->
+    <div class="bg-surface-container-lowest p-6 rounded-sm space-y-3">
+    <div class="flex items-center gap-3">
+    <span class="material-symbols-outlined text-primary text-lg">info</span>
+    <span class="text-[10px] font-bold text-outline uppercase tracking-widest">Regional Min Charges</span>
+    </div>
+    <p class="text-xs text-zinc-500 leading-relaxed font-body">
+                        Residential projects are subject to a $1,200 minimum engagement fee. Estimates exclude site-specific complex repairs or vertical coating needs.
+                    </p>
+    </div>
+    </div>
+    </main>
+    <!-- BottomNavBar -->
+    <nav class="fixed bottom-0 w-full z-50 pb-safe bg-zinc-950/80 backdrop-blur-2xl border-t border-white/5">
+    <div class="flex justify-around items-center h-16 w-full px-4">
+    <a class="flex flex-col items-center justify-center text-zinc-500 opacity-60 hover:opacity-100 transition-all tap-highlight-transparent" href="index.html">
+    <span class="material-symbols-outlined">home_work</span>
+    <span class="font-['Inter'] text-[10px] font-medium tracking-widest uppercase mt-1">Home</span>
+    </a>
+    <a class="flex flex-col items-center justify-center text-zinc-500 opacity-60 hover:opacity-100 transition-all tap-highlight-transparent" href="services.html">
+    <span class="material-symbols-outlined">layers</span>
+    <span class="font-['Inter'] text-[10px] font-medium tracking-widest uppercase mt-1">Services</span>
+    </a>
+    <a class="flex flex-col items-center justify-center text-zinc-500 opacity-60 hover:opacity-100 transition-all tap-highlight-transparent" href="gallery.html">
+    <span class="material-symbols-outlined">collections</span>
+    <span class="font-['Inter'] text-[10px] font-medium tracking-widest uppercase mt-1">Gallery</span>
+    </a>
+    <a class="flex flex-col items-center justify-center text-white scale-110 transition-all tap-highlight-transparent" href="quote.html">
+    <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">calculate</span>
+    <span class="font-['Inter'] text-[10px] font-medium tracking-widest uppercase mt-1">Quote</span>
+    </a>
+    </div>
+    </nav>
+</div>
+
+<!-- DESKTOP VERSION -->
+<div class="hidden md:block">
+<!-- Mouse Follower -->
+<div class="fixed top-0 left-0 w-8 h-8 rounded-full border border-primary/30 pointer-events-none z-[100] transition-transform duration-300 ease-out -translate-x-1/2 -translate-y-1/2 hidden lg:block" id="mouse-follower"></div>
+<div class="fixed top-0 left-0 w-1 h-1 bg-primary rounded-full pointer-events-none z-[101] -translate-x-1/2 -translate-y-1/2 hidden lg:block" id="mouse-dot"></div>
+<!-- Scroll Progress Indicator -->
+<div class="fixed top-0 left-0 w-full h-1 z-[60] pointer-events-none">
+    <div class="h-full bg-primary w-0 transition-all duration-150 ease-out shadow-[0_0_10px_rgba(255,255,255,0.5)]" id="scroll-progress"></div>
+</div>
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-[#131314]/70 backdrop-blur-xl transition-colors duration-500">
+<div class="flex justify-between items-center px-6 md:px-12 h-20 w-full">
+<a class="text-2xl font-black tracking-tighter text-[#FFFFFF] font-headline uppercase" href="index.html">VIVID SURFACE</a>
+<div class="hidden md:flex items-center space-x-8 font-headline font-bold tracking-tight uppercase text-[13px]">
+<a class="text-[#D4D4D4] hover:text-[#FFFFFF] transition-colors" href="services.html">Services</a>
+<a class="text-[#D4D4D4] hover:text-[#FFFFFF] transition-colors" href="gallery.html">Gallery</a>
+<a class="text-[#D4D4D4] hover:text-[#FFFFFF] transition-colors" href="contact.html">Contact</a>
+<a class="bg-primary text-on-primary px-6 py-2.5 rounded-DEFAULT text-[12px] font-black hover:bg-primary-container transition-all duration-300 ease-out" href="quote.html">GET A QUOTE</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="md:hidden text-primary p-2" id="mobile-menu-btn">
+<span class="material-symbols-outlined" style="font-size: 30px;">menu</span>
+</button>
+</div>
+</div>
+<!-- Mobile Menu -->
+<div class="hidden md:hidden bg-[#131314] border-t border-outline-variant/15 px-6 py-8 space-y-6" id="mobile-menu">
+<a class="block text-xl font-headline font-bold tracking-tight uppercase text-[#D4D4D4]" href="services.html">Services</a>
+<a class="block text-xl font-headline font-bold tracking-tight uppercase text-[#D4D4D4]" href="gallery.html">Gallery</a>
+<a class="block text-xl font-headline font-bold tracking-tight uppercase text-[#D4D4D4]" href="contact.html">Contact</a>
+<a class="block w-full bg-primary text-on-primary px-8 py-4 font-headline font-bold text-[14px] tracking-widest rounded-DEFAULT text-center" href="quote.html">
+            GET A QUOTE
+        </a>
+</div>
+</nav>
+<!-- SideNavBar (Sticky Contact) -->
+<a class="fixed right-0 top-1/2 -translate-y-1/2 z-40 flex flex-col items-center py-6 px-3 bg-[#FFFFFF] rounded-l-sm shadow-[0_0_40px_rgba(255,255,255,0.06)] hover:-translate-x-1 transition-transform duration-300 group" href="contact.html">
+<div class="flex flex-col items-center gap-2">
+<span class="material-symbols-outlined text-[#131314]" style="font-variation-settings: 'FILL' 1;">mail</span>
+<span class="font-['Inter'] font-semibold text-[10px] uppercase tracking-widest text-[#131314] [writing-mode:vertical-lr] rotate-180">Contact Us</span>
+</div>
+</a>
+<main class="pt-32 pb-24 px-6 md:px-12 max-w-7xl mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-16">
+<!-- Main Content Area -->
+<div class="lg:col-span-8 space-y-12">
+<header class="space-y-4">
+<div class="flex items-center gap-3">
+<span class="h-[1px] w-12 bg-outline-variant"></span>
+<span class="text-[11px] font-bold tracking-[0.3em] uppercase text-outline">Precision Estimator</span>
+</div>
+<h1 class="text-5xl md:text-7xl font-headline font-extrabold tracking-tighter text-primary uppercase">
+                        GET AN <span class="text-outline-variant">INSTANT</span> QUOTE
+                    </h1>
+</header>
+<!-- Form Section -->
+<section class="bg-surface-container-low p-8 md:p-12 rounded-lg relative overflow-hidden">
+<div class="absolute top-0 right-0 w-64 h-64 bg-primary/5 blur-[100px] -mr-32 -mt-32"></div>
+<form class="grid grid-cols-1 md:grid-cols-2 gap-8 relative z-10">
+<!-- Project Type (Service Category) -->
+<div class="space-y-2">
+<label class="text-[11px] font-bold tracking-widest uppercase text-outline ml-1">Service Category</label>
+<div class="relative">
+<select class="w-full bg-surface-container-highest border-none text-on-surface text-sm py-4 px-5 rounded-DEFAULT appearance-none focus:ring-1 focus:ring-primary/50 transition-all">
+<option>Garage</option>
+<option>Basement</option>
+<option>Commercial</option>
+<option>Industrial</option>
+<option>Pool Deck</option>
+</select>
+<span class="material-symbols-outlined absolute right-4 top-1/2 -translate-y-1/2 pointer-events-none text-outline text-sm">expand_more</span>
+</div>
+</div>
+<!-- Coating System -->
+<div class="space-y-2">
+<label class="text-[11px] font-bold tracking-widest uppercase text-outline ml-1">Coating System</label>
+<div class="relative">
+<select class="w-full bg-surface-container-highest border-none text-on-surface text-sm py-4 px-5 rounded-DEFAULT appearance-none focus:ring-1 focus:ring-primary/50 transition-all">
+<option>Solid ($5-$9/sf)</option>
+<option>Flake ($6-$11/sf)</option>
+<option>Quartz ($8-$13/sf)</option>
+<option>Metallic ($9-$15/sf)</option>
+<option>3D/Marble ($10-$16+/sf)</option>
+</select>
+<span class="material-symbols-outlined absolute right-4 top-1/2 -translate-y-1/2 pointer-events-none text-outline text-sm">expand_more</span>
+</div>
+</div>
+<!-- Current Surface Condition -->
+<div class="space-y-2">
+<label class="text-[11px] font-bold tracking-widest uppercase text-outline ml-1">Surface Condition</label>
+<div class="relative">
+<select class="w-full bg-surface-container-highest border-none text-on-surface text-sm py-4 px-5 rounded-DEFAULT appearance-none focus:ring-1 focus:ring-primary/50 transition-all">
+<option>Good (No surcharge)</option>
+<option>Fair (+$0.50-$2.00/sf)</option>
+<option>Poor (+$1.00-$6.00/sf)</option>
+</select>
+<span class="material-symbols-outlined absolute right-4 top-1/2 -translate-y-1/2 pointer-events-none text-outline text-sm">expand_more</span>
+</div>
+</div>
+<!-- Square Footage -->
+<div class="space-y-2">
+<label class="text-[11px] font-bold tracking-widest uppercase text-outline ml-1">Est. Square Footage</label>
+<input class="w-full bg-surface-container-highest border-none text-on-surface text-sm py-4 px-5 rounded-DEFAULT focus:ring-1 focus:ring-primary/50 placeholder:text-outline-variant transition-all" placeholder="e.g. 2500" type="number"/>
+</div>
+<!-- Climate Add-ons & Technical Enhancements -->
+<div class="md:col-span-2 space-y-4">
+<label class="text-[11px] font-bold tracking-widest uppercase text-outline ml-1">Climate Add-ons &amp; Enhancements</label>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+<label class="flex items-center gap-3 bg-surface-container p-4 rounded-DEFAULT cursor-pointer hover:bg-surface-container-high transition-colors">
+<input class="custom-checkbox" type="checkbox"/>
+<span class="text-xs font-semibold text-on-surface-variant uppercase">Moisture Barrier</span>
+</label>
+<label class="flex items-center gap-3 bg-surface-container p-4 rounded-DEFAULT cursor-pointer hover:bg-surface-container-high transition-colors">
+<input class="custom-checkbox" type="checkbox"/>
+<span class="text-xs font-semibold text-on-surface-variant uppercase">Anti-Slip</span>
+</label>
+<label class="flex items-center gap-3 bg-surface-container p-4 rounded-DEFAULT cursor-pointer hover:bg-surface-container-high transition-colors">
+<input class="custom-checkbox" type="checkbox"/>
+<span class="text-xs font-semibold text-on-surface-variant uppercase">UV-Polyaspartic</span>
+</label>
+</div>
+</div>
+<!-- Contact Info -->
+<div class="space-y-2">
+<label class="text-[11px] font-bold tracking-widest uppercase text-outline ml-1">Name</label>
+<input class="w-full bg-surface-container-highest border-none text-on-surface text-sm py-4 px-5 rounded-DEFAULT focus:ring-1 focus:ring-primary/50 placeholder:text-outline-variant transition-all" placeholder="John Doe" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="text-[11px] font-bold tracking-widest uppercase text-outline ml-1">Email</label>
+<input class="w-full bg-surface-container-highest border-none text-on-surface text-sm py-4 px-5 rounded-DEFAULT focus:ring-1 focus:ring-primary/50 placeholder:text-outline-variant transition-all" placeholder="john@example.com" type="email"/>
+</div>
+<!-- CTA -->
+<div class="md:col-span-2 pt-4">
+<button class="w-full platinum-gradient text-on-primary-container font-headline font-black py-5 rounded-DEFAULT tracking-[0.2em] uppercase text-sm hover:opacity-90 transition-all active:scale-[0.98] flex items-center justify-center gap-3" type="submit">
+                                CALCULATE ESTIMATE
+                                <span class="material-symbols-outlined text-lg">arrow_forward</span>
+</button>
+<div class="mt-6 space-y-4">
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4 text-[9px] font-bold text-outline uppercase tracking-wider text-center">
+<div class="p-2 border border-outline-variant/30 rounded">Garage Min: $450</div>
+<div class="p-2 border border-outline-variant/30 rounded">Basement Min: $500</div>
+<div class="p-2 border border-outline-variant/30 rounded">Comm Min: $750</div>
+<div class="p-2 border border-outline-variant/30 rounded">Ind Min: $1000</div>
+</div>
+<p class="text-[10px] text-center text-outline-variant uppercase tracking-widest">Pricing based on regional material costs and system selections. Final quotes require site inspection.</p>
+</div>
+</div>
+</form>
+</section>
+</div>
+<!-- Sidebar -->
+<aside class="lg:col-span-4 space-y-12">
+<!-- Location Panel -->
+<div class="bg-surface-container rounded-lg p-8 border-l border-primary/10">
+<h3 class="font-headline font-bold text-primary text-xl mb-6 uppercase tracking-tight">Service Area</h3>
+<div class="aspect-video w-full rounded-DEFAULT overflow-hidden grayscale contrast-125 mb-6">
+<img class="w-full h-full object-cover opacity-60" data-alt="stylized architectural map of a metropolitan area in dark charcoal and platinum tones showing service coverage" data-location="South Bend, Indiana" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAuDj0RARnnLrhjOBV0SGsbvpCSfYi5-DqzC9YIfvo_o_s_0Wg36MUme1nmHnaKJd3L7Q3a5bdpZ5-qtJNNapCLbMh_ZoKfKcnPI3U1i9qHFTzvTMycj2B7AsRyvfW3_D631MXvHag_k3YKN4mJ5-pRAPlUv9aCtClJWS1x3O6QseDH_kI_dlZi_dXyQa3QDpFRV4sLHb0otVMjovOWlTwvHVineFuXDJ2An_llaoKpNZwpNREi4cLGeT11n_RqvHldr8d6F6Rothg"/>
+</div>
+<ul class="space-y-4">
+<li class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary text-sm mt-1">location_on</span>
+<span class="text-sm text-on-surface-variant leading-relaxed">Serving the Michiana region and surrounding areas from our South Bend HQ.</span>
+</li>
+<li class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary text-sm mt-1">schedule</span>
+<span class="text-sm text-on-surface-variant leading-relaxed">Mon - Fri: 08:00 - 18:00<br/>Weekend by appointment</span>
+</li>
+</ul>
+</div>
+<!-- Contact Panel -->
+<div class="space-y-8 pl-4">
+<div class="group">
+<label class="text-[10px] font-bold text-outline-variant tracking-[0.4em] uppercase block mb-2">Direct Line</label>
+<a class="text-2xl font-headline font-bold text-primary hover:text-outline transition-colors" href="tel:15745550192">+1 (574) 555-0192</a>
+</div>
+<div class="group">
+<label class="text-[10px] font-bold text-outline-variant tracking-[0.4em] uppercase block mb-2">Electronic Mail</label>
+<a class="text-xl font-headline font-bold text-primary hover:text-outline transition-colors" href="mailto:precision@vividsurface.com">PRECISION@VIVIDSURFACE.COM</a>
+</div>
+<div class="pt-8 flex gap-6">
+<a class="h-10 w-10 border border-outline-variant/30 flex items-center justify-center rounded-DEFAULT text-primary hover:bg-primary/5 transition-colors" href="#">
+<span class="material-symbols-outlined text-lg">share</span>
+</a>
+<a class="h-10 w-10 border border-outline-variant/30 flex items-center justify-center rounded-DEFAULT text-primary hover:bg-primary/5 transition-colors" href="#">
+<span class="material-symbols-outlined text-lg">grid_view</span>
+</a>
+</div>
+</div>
+</aside>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-[#0E0E0F] border-t border-[#474747]/15">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12 px-6 md:px-12 py-20 w-full">
+<div class="space-y-6">
+<div class="text-xl font-bold text-[#FFFFFF] uppercase font-headline">VIVID SURFACE</div>
+<p class="text-[#D4D4D4] font-body text-[13px] max-w-xs opacity-80 leading-relaxed">
+                    Engineering premium residential coatings for elite environments. From luxury home garages to high-end interiors, we define the surface.
+                </p>
+</div>
+<div class="grid grid-cols-2 gap-8">
+<div>
+<h5 class="text-primary text-[11px] font-bold tracking-[0.2em] uppercase mb-6">Navigation</h5>
+<ul class="space-y-4">
+<li><a class="text-[#474747] hover:text-[#D4D4D4] transition-colors font-body text-[13px]" href="services.html">Services</a></li>
+<li><a class="text-[#474747] hover:text-[#D4D4D4] transition-colors font-body text-[13px]" href="gallery.html">Gallery</a></li>
+<li><a class="text-[#474747] hover:text-[#D4D4D4] transition-colors font-body text-[13px]" href="contact.html">Contact</a></li>
+</ul>
+</div>
+<div>
+<h5 class="text-primary text-[11px] font-bold tracking-[0.2em] uppercase mb-6">Network</h5>
+<ul class="space-y-4">
+<li><a class="text-[#474747] hover:text-[#D4D4D4] transition-colors font-body text-[13px]" href="#">Instagram</a></li>
+<li><a class="text-[#474747] hover:text-[#D4D4D4] transition-colors font-body text-[13px]" href="#">LinkedIn</a></li>
+<li><a class="text-[#474747] hover:text-[#D4D4D4] transition-colors font-body text-[13px]" href="contact.html">HQ: South Bend, IN</a></li>
+</ul>
+</div>
+</div>
+<div class="flex flex-col md:items-end justify-between">
+<div class="text-right hidden md:block">
+<span class="font-label text-[10px] tracking-[0.3em] text-[#474747] uppercase block mb-2">Private Client Registry</span>
+<div class="flex gap-2">
+<input class="bg-surface-container-highest border-none text-primary text-xs px-4 py-2 w-48 focus:ring-1 focus:ring-primary/50" placeholder="Email" type="email"/>
+<button class="bg-primary text-on-primary p-2 flex items-center justify-center">
+<span class="material-symbols-outlined" style="font-size: 16px;">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="text-[#D4D4D4] font-body text-[11px] opacity-60 mt-12 md:mt-0">
+                    © 2024 VIVID SURFACE LLC. LUXURY RESIDENTIAL COATINGS.
+                </div>
+</div>
+</div>
+</footer>
+</div>
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+        const hamburger = document.getElementById('mobile-hamburger-quote');
+        
+        const toggleMenu = () => {
+             if (menu) menu.classList.toggle('hidden');
+        };
+
+        if (btn) btn.addEventListener('click', toggleMenu);
+        if (hamburger) hamburger.addEventListener('click', toggleMenu);
+
+        // Scroll Progress Logic
+        const progressBar = document.getElementById('scroll-progress');
+        if (progressBar) {
+            window.addEventListener('scroll', () => {
+                const winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+                const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+                const scrolled = (winScroll / height) * 100;
+                progressBar.style.width = scrolled + "%";
+            });
+        }
+
+        // Mouse Follower Logic
+        const follower = document.getElementById('mouse-follower');
+        const dot = document.getElementById('mouse-dot');
+        if (follower && dot) {
+            window.addEventListener('mousemove', (e) => {
+                follower.style.left = e.clientX + 'px';
+                follower.style.top = e.clientY + 'px';
+                dot.style.left = e.clientX + 'px';
+                dot.style.top = e.clientY + 'px';
+            });
+        }
+    });
+</script>
+</body></html>
